@@ -1,0 +1,1 @@
+export default function LanguageToggle({lang,setLang}){return <button onClick={()=>setLang(lang==="te"?"en":"te")}>{lang==="te"?"English":"తెలుగు"}</button>}
