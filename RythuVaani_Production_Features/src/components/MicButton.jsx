@@ -1,1 +1,0 @@
-export default function MicButton({start}){return <button className="mic" onClick={start}>🎤</button>}

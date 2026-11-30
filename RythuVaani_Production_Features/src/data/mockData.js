@@ -1,1 +1,0 @@
-export const mandi={mirchi:18500,paddy:2400,cotton:7600}; export const buyers=[{name:"Ravi Traders",phone:"9000000001"},{name:"Anakapalli Agri",phone:"9000000002"}];
