@@ -1,0 +1,1 @@
+export default function Header(){return <div className="header"><h1>🌾 Rythu Vaani</h1><p>Voice First Farmer Assistant</p></div>}

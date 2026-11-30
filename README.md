@@ -1,2 +1,2 @@
-# rythu-vaani
-Voice-first AI assistant for Telugu farmers providing crop diagnosis, mandi prices, weather advisories, and buyer discovery using natural voice interactions.
+# Rythu Vaani
+Voice-first farmer assistant with Crop Doctor, Mandi and Weather demo flows.
